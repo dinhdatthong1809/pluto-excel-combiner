@@ -1,0 +1,54 @@
+# npm generated files 
+
+node_modules/
+**/node_modules/
+
+# MacOS generated files
+**/.DS_Store
+
+# cds generated files 
+
+**/gen/
+**/edmx/
+*.log
+*.sql
+*.sqlite
+*.iml
+
+# maven generated files
+
+**/target/
+**/.flattened-pom.xml
+
+#codebuddy generated files
+
+codebuddy/
+
+#mbt generated files
+mta_archives/
+*.mta
+#ide generated files
+.idea/
+.vscode/
+
+# added by cds
+.cdsrc-private.json
+
+# cert files
+*.crt
+*.key
+/.manage-contract-service_mta_build_tmp
+
+*events.txt
+
+resources/*
+srv/src/main/resources/static/*
+.clinerules
+app/prompts/
+prompts/
+prompts-ui/
+
+default-env.jsonlocal
+
+current-gen-contracts*/
+/**/extensibility.properties
